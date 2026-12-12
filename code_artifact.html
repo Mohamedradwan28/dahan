@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معلم دهانات وديكورات مكة المكرمة | 0553727512</title>
+    <meta name="description" content="أفضل معلم دهانات وديكورات حديثة في مكة المكرمة - دهانات داخلية، خارجية، بروفايل، بديل الرخام والخشب، ورق جدران، ومعالجة الرطوبة. اتصل الآن: 0553727512">
+    
+    <!-- تحميل خط Cairo من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- تحميل مكتبة أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#1C1E22',
+                            charcoal: '#25282E',
+                            gold: '#C59B5F',
+                            goldLight: '#D8B47C',
+                            goldDark: '#A67E43',
+                            light: '#FAF8F5'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تحسينات إضافية للتمرير والأنيميشن */
+        body {
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            background-color: #FAF8F5;
+        }
+        
+        /* تأثير النبض للأزرار العائمة */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulse-ring 2s infinite;
+        }
+
+        /* تخصيص شريط التمرير */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1C1E22;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C59B5F;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A67E43;
+        }
+
+        /* تدرج لوني ذهبي للنصوص */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #E2C391 0%, #C59B5F 50%, #9E763B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-gray-800 antialiased selection:bg-brand-gold selection:text-brand-dark">
+
+    <!-- ==================== 1. الشريط العلوي (Navbar) ==================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-brand-dark/95 backdrop-blur-md border-b border-gray-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- الشعار (Logo) -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-gold to-brand-goldDark flex items-center justify-center text-brand-dark shadow-lg group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-paint-roller text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-white font-extrabold text-lg sm:text-xl tracking-wide leading-tight">معلم دهانات <span class="text-brand-gold">مكة</span></span>
+                        <span class="block text-gray-400 text-xs font-medium">للديكورات والتشطيبات الحديثة</span>
+                    </div>
+                </a>
+
+                <!-- روابط التنقل (Desktop) -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-gray-300">
+                    <a href="#home" class="hover:text-brand-gold transition-colors py-2">الرئيسية</a>
+                    <a href="#services" class="hover:text-brand-gold transition-colors py-2">خدماتنا</a>
+                    <a href="#calculator" class="hover:text-brand-gold transition-colors py-2 flex items-center gap-1.5">
+                        <i class="fa-solid fa-calculator text-brand-gold text-xs"></i> حاسبة التكلفة
+                    </a>
+                    <a href="#portfolio" class="hover:text-brand-gold transition-colors py-2">أعمالنا في مكة</a>
+                    <a href="#why-us" class="hover:text-brand-gold transition-colors py-2">مميزاتنا</a>
+                    <a href="#reviews" class="hover:text-brand-gold transition-colors py-2">آراء العملاء</a>
+                    <a href="#contact" class="hover:text-brand-gold transition-colors py-2">تواصل معنا</a>
+                </nav>
+
+                <!-- أزرار الإجراء السريع + زر القائمة للهاتف -->
+                <div class="flex items-center gap-3">
+                    <a href="tel:0553727512" class="hidden sm:inline-flex items-center gap-2 bg-brand-gold hover:bg-brand-goldLight text-brand-dark font-bold px-4 py-2.5 rounded-xl shadow-md hover:shadow-brand-gold/20 transition-all text-sm">
+                        <i class="fa-solid fa-phone-volume animate-pulse"></i>
+                        <span dir="ltr">055 372 7512</span>
+                    </a>
+                    
+                    <!-- زر قائمة الجوال -->
+                    <button id="mobile-menu-btn" aria-label="فتح القائمة" class="lg:hidden p-2.5 rounded-xl bg-brand-charcoal text-gray-200 hover:text-brand-gold border border-gray-700 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- القائمة المنسدلة للجوال (Mobile Menu) -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-charcoal border-b border-gray-800 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl text-gray-200 hover:bg-brand-dark hover:text-brand-gold font-semibold">الرئيسية</a>
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-gray-200 hover:bg-brand-dark hover:text-brand-gold font-semibold">خدماتنا</a>
+            <a href="#calculator" class="mobile-link block px-4 py-2.5 rounded-xl text-brand-gold bg-brand-dark/50 font-bold">
+                <i class="fa-solid fa-calculator ml-2"></i> حاسبة تكلفة الدهان
+            </a>
+            <a href="#portfolio" class="mobile-link block px-4 py-2.5 rounded-xl text-gray-200 hover:bg-brand-dark hover:text-brand-gold font-semibold">أعمالنا في مكة</a>
+            <a href="#why-us" class="mobile-link block px-4 py-2.5 rounded-xl text-gray-200 hover:bg-brand-dark hover:text-brand-gold font-semibold">لماذا تختارنا؟</a>
+            <a href="#reviews" class="mobile-link block px-4 py-2.5 rounded-xl text-gray-200 hover:bg-brand-dark hover:text-brand-gold font-semibold">آراء العملاء</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-gray-200 hover:bg-brand-dark hover:text-brand-gold font-semibold">طلب معاينة مجانية</a>
+            <div class="pt-3 border-t border-gray-700 flex flex-col gap-2">
+                <a href="tel:0553727512" class="w-full flex items-center justify-center gap-2 bg-brand-gold text-brand-dark font-bold py-3 rounded-xl">
+                    <i class="fa-solid fa-phone"></i> اتصال مباشر: 0553727512
+                </a>
+                <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold py-3 rounded-xl">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> مراسلة واتساب
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. قسم الواجهة الرئيسية (Hero Section) ==================== -->
+    <section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 bg-brand-dark overflow-hidden">
+        <!-- صورة خلفية فاخرة لتشطيب داخلي عصري يجمع بين الجبس والإضاءة المخفية والبدائل الخشبية -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1920&q=85" 
+                 onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/1C1E22/C59B5F?text=دهانات+وديكورات+مكة+المكرمة';" 
+                 alt="صالة بتشطيب حديث يجمع بين ديكورات الجبس والإضاءة المخفية والبدائل الخشبية في مكة" 
+                 class="w-full h-full object-cover opacity-35 scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/80 to-brand-dark/60"></div>
+        </div>
+
+        <!-- عناصر زخرفية ذهبية -->
+        <div class="absolute top-32 right-10 w-72 h-72 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 left-10 w-96 h-96 bg-brand-gold/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- النص الرئيسي وأزرار التفاعل -->
+                <div class="lg:col-span-7 text-center lg:text-right space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-charcoal/90 border border-brand-gold/30 text-brand-gold text-xs sm:text-sm font-bold shadow-md">
+                        <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+                        خدمة سريعة ومعاينة مجانية في جميع أحياء مكة المكرمة
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight">
+                        نُبدع في تنفيذ <span class="text-gold-gradient">أرقى الدهانات والديكورات</span> الحديثة بمكة
+                    </h1>
+
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        نحوّل منزلك، فيلتك، أو مكتبك إلى تحفة فنية متكاملة. خبرة طويلة في تنفيذ الدهانات الداخلية والخارجية (بروفايل ورشات)، ديكورات بديل الرخام والخشب، ورق الجدران، ومعالجة الرطوبة بأجود خامات <strong class="text-white">جوتن والجزيرة</strong>.
+                    </p>
+
+                    <!-- أزرار الاتصال والواتساب الفورية -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="tel:0553727512" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-brand-gold hover:bg-brand-goldLight text-brand-dark font-extrabold text-base sm:text-lg px-7 py-4 rounded-2xl shadow-xl shadow-brand-gold/20 transition-all transform hover:-translate-y-1">
+                            <i class="fa-solid fa-phone-flip"></i>
+                            <span>اتصل الآن: <span dir="ltr">0553727512</span></span>
+                        </a>
+
+                        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A3%D9%88%20%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-base sm:text-lg px-7 py-4 rounded-2xl shadow-xl shadow-[#25D366]/20 transition-all transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>تواصل واتساب</span>
+                        </a>
+                    </div>
+
+                    <!-- إحصائيات سريعة -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-800/80 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-brand-gold">+12</div>
+                            <div class="text-xs sm:text-sm text-gray-400">سنة خبرة بمكة</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-brand-gold">+450</div>
+                            <div class="text-xs sm:text-sm text-gray-400">مشروع منجز</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-black text-brand-gold">100%</div>
+                            <div class="text-xs sm:text-sm text-gray-400">ضمان الجودة</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة تفاعلية جانبية على الشاشات الكبيرة -->
+                <div class="lg:col-span-5">
+                    <div class="bg-brand-charcoal/90 backdrop-blur-md border border-gray-700/80 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="absolute -top-4 left-6 bg-brand-gold text-brand-dark text-xs font-extrabold px-4 py-1.5 rounded-full shadow-md">
+                            خصم خاص لأهالي مكة المكرمة
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">احصل على عرض سعر سريع</h3>
+                        <p class="text-gray-400 text-sm mb-6">اختر الخدمة وسيتم توجيهك مباشرة لمحادثة المعلم عبر واتساب لتحديد موعد المعاينة المجانية.</p>
+                        
+                        <div class="space-y-3">
+                            <a href="https://wa.me/966553727512?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="flex items-center justify-between p-3.5 rounded-2xl bg-brand-dark hover:bg-brand-dark/70 border border-gray-800 hover:border-brand-gold/50 transition-all group">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-10 h-10 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center"><i class="fa-solid fa-brush"></i></span>
+                                    <span class="text-white font-semibold text-sm">دهانات داخلية مودرن</span>
+                                </div>
+                                <i class="fa-solid fa-arrow-left text-gray-500 group-hover:text-brand-gold group-hover:-translate-x-1 transition-all"></i>
+                            </a>
+
+                            <a href="https://wa.me/966553727512?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA%20%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D9%88%D8%A8%D8%B1%D9%88%D9%81%D8%A7%D9%8A%D9%84%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="flex items-center justify-between p-3.5 rounded-2xl bg-brand-dark hover:bg-brand-dark/70 border border-gray-800 hover:border-brand-gold/50 transition-all group">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-10 h-10 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center"><i class="fa-solid fa-building"></i></span>
+                                    <span class="text-white font-semibold text-sm">واجهات خارجية وبروفايل</span>
+                                </div>
+                                <i class="fa-solid fa-arrow-left text-gray-500 group-hover:text-brand-gold group-hover:-translate-x-1 transition-all"></i>
+                            </a>
+
+                            <a href="https://wa.me/966553727512?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85%20%D9%88%D8%A7%D9%84%D8%AE%D8%B4%D8%A8%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="flex items-center justify-between p-3.5 rounded-2xl bg-brand-dark hover:bg-brand-dark/70 border border-gray-800 hover:border-brand-gold/50 transition-all group">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-10 h-10 rounded-xl bg-brand-gold/10 text-brand-gold flex items-center justify-center"><i class="fa-solid fa-layer-group"></i></span>
+                                    <span class="text-white font-semibold text-sm">بديل الرخام والخشب</span>
+                                </div>
+                                <i class="fa-solid fa-arrow-left text-gray-500 group-hover:text-brand-gold group-hover:-translate-x-1 transition-all"></i>
+                            </a>
+
+                            <a href="#calculator" class="mt-4 w-full flex items-center justify-center gap-2 bg-gray-800 hover:bg-gray-700 text-brand-gold font-bold py-3.5 rounded-2xl border border-brand-gold/30 transition-all text-sm">
+                                <i class="fa-solid fa-calculator"></i>
+                                <span>احسب التكلفة التقريبية بنفسك</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. قسم الخدمات (Services Section) ==================== -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-goldDark font-bold text-sm tracking-wider uppercase bg-brand-gold/15 px-4 py-1.5 rounded-full">خدماتنا المتكاملة</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-brand-dark mt-4 mb-4">نقدم حلول دهانات وديكورات متكاملة في مكة</h2>
+                <p class="text-gray-600 text-base sm:text-lg">نجمع بين دقة التنفيذ، نظافة العمل، وأحدث صيحات الألوان والديكور لتلبية كافة تطلعاتكم.</p>
+            </div>
+
+            <!-- شبكة البطاقات التفاعلية (6 خدمات بصور واقعية معبرة) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- خدمة 1: دهانات داخلية لغرف المعيشة والصالات -->
+                <div class="group bg-brand-light rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x500/1C1E22/C59B5F?text=دهانات+داخلية+مودرن';" 
+                             alt="غرفة معيشة بألوان دهانات هادئة ومتناسقة مع إضاءة ديكورية وأثاث عصري" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-4 right-4 bg-brand-gold text-brand-dark text-xs font-extrabold px-3 py-1 rounded-lg">جوتن والجزيرة</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-paint-roller"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-dark">دهانات داخلية مودرن</h3>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                تنفيذ كافة أنواع الدهانات الداخلية للصالات وغرف المعيشة (سادة، نصف لمعة، ربع لمعة، مطفي، ودهانات قطيفة وشمواه) بتأسيس معجون احترافي يضمن نعومة الجدران وثبات اللون.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20(%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9%20%D9%85%D9%88%D8%AF%D8%B1%D9%86)%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-bold py-3 rounded-xl transition-colors text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> اطلب الخدمة عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- خدمة 2: واجهات خارجية وبروفايل -->
+                <div class="group bg-brand-light rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x500/1C1E22/C59B5F?text=دهانات+واجهات+وبروفايل';" 
+                             alt="دهانات واجهات مباني خارجية وبروفايل مقاومة لحرارة مكة" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-4 right-4 bg-brand-gold text-brand-dark text-xs font-extrabold px-3 py-1 rounded-lg">مقاوم لحرارة مكة</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-city"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-dark">واجهات خارجية وبروفايل</h3>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                دهانات خارجية للفلل والعمائر (بروفايل، جرافيت، رشة أمريكية) مصممة خصيصاً لتحمل درجات الحرارة العالية وأشعة الشمس في مكة المكرمة دون تقشر أو بهتان.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20(%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA%20%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9%20%D9%88%D8%A8%D8%B1%D9%88%D9%81%D8%A7%D9%8A%D9%84)%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-bold py-3 rounded-xl transition-colors text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> اطلب الخدمة عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- خدمة 3: ديكورات الجبس وبديل الخشب والرخام -->
+                <div class="group bg-brand-light rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x500/1C1E22/C59B5F?text=بديل+الخشب+والرخام';" 
+                             alt="صالة بتشطيب حديث يجمع بين ديكورات الجبس والإضاءة المخفية والبدائل الخشبية" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-4 right-4 bg-brand-gold text-brand-dark text-xs font-extrabold px-3 py-1 rounded-lg">الأكثر طلباً</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-border-all"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-dark">ديكورات بديل الخشب والرخام</h3>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                توريد وتركيب ألواح بديل الرخام وتكسيات بديل الخشب للمجالس، الصالات، وخلفيات الشاشات مع أسقف جبسية وإضاءة مخفية (LED) بتصاميم فخمة.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20(%D8%AF%D9%8A%D9%83%D9%88%D8%B1%D8%A7%D8%AA%20%D8%A8%D8%AF%D9%8A%D9%84%20%D8%A7%D9%84%D8%AE%D8%B4%D8%A8%20%D9%88%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D9%85)%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-bold py-3 rounded-xl transition-colors text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> اطلب الخدمة عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- خدمة 4: تشطيب المداخل والممرات والديكورات الجبسية -->
+                <div class="group bg-brand-light rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x500/1C1E22/C59B5F?text=تشطيب+مداخل+وممرات';" 
+                             alt="ممر داخلي بدهانات حيادية ناعمة وأسقف جبسية بإضاءة جدارية" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-4 right-4 bg-brand-gold text-brand-dark text-xs font-extrabold px-3 py-1 rounded-lg">إضاءة جدارية وجبس</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-archway"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-dark">تشطيب المداخل والأسقف الجبسية</h3>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                تنفيذ دهانات حيادية ناعمة للمداخل والممرات الداخلية مع براويز الفوم والأسقف الجبسية المعلقة وتوزيع الإضاءة الجدارية والمخفية بأسلوب راقٍ.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20(%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%AE%D9%84%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%82%D9%81%20%D8%A7%D9%84%D8%AC%D8%A8%D8%B3%D9%8A%D8%A9)%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-bold py-3 rounded-xl transition-colors text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> اطلب الخدمة عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- خدمة 5: ترميم ومعالجة الرطوبة والتشققات -->
+                <div class="group bg-brand-light rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x500/1C1E22/C59B5F?text=معالجة+الرطوبة+والتشققات';" 
+                             alt="فني دهانات محترف ينفذ طلاء الجدران ومعالجة الرطوبة" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-4 right-4 bg-brand-gold text-brand-dark text-xs font-extrabold px-3 py-1 rounded-lg">حلول جذرية</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-house-chimney-crack"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-dark">ترميم ومعالجة الرطوبة والتشققات</h3>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                كشط الدهانات المتقشرة، معالجة الرطوبة والأملاح بمواد عازلة متخصصة، وإغلاق الشروخ والتشققات الجدارية قبل إعادة الدهان لضمان عدم عودتها.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20(%D8%AA%D8%B1%D9%85%D9%8A%D9%85%20%D9%88%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B7%D9%88%D8%A8%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D9%82%D9%82%D8%A7%D8%AA)%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-bold py-3 rounded-xl transition-colors text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> اطلب الخدمة عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- خدمة 6: ورق جدران ثلاثي الأبعاد وإيبوكسي -->
+                <div class="group bg-brand-light rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x500/1C1E22/C59B5F?text=ورق+جدران+ثلاثي+الأبعاد';" 
+                             alt="ورق جدران ثلاثي الأبعاد وتشطيبات خاصة" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-4 right-4 bg-brand-gold text-brand-dark text-xs font-extrabold px-3 py-1 rounded-lg">خامات كورية وإيطالية</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 rounded-xl bg-brand-dark text-brand-gold flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-panorama"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-dark">ورق جدران 3D ودهانات إيبوكسي</h3>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                                تركيب أحدث تشكيلات ورق الجدران ثلاثي الأبعاد القابل للغسيل للغرف والصالات، بالإضافة إلى طلاء أرضيات الإيبوكسي المقاوم للاحتكاك والرطوبة.
+                            </p>
+                        </div>
+                        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20(%D9%88%D8%B1%D9%82%20%D8%AC%D8%AF%D8%B1%D8%A7%D9%86%203D%20%D9%88%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A5%D9%8A%D8%A8%D9%88%D9%83%D8%B3%D9%8A)%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-bold py-3 rounded-xl transition-colors text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> اطلب الخدمة عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. حاسبة تقدير تكلفة الدهان (Interactive Cost Calculator) ==================== -->
+    <section id="calculator" class="py-20 bg-brand-dark text-white relative overflow-hidden">
+        <!-- خلفية زخرفية -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-gold font-bold text-sm bg-brand-charcoal border border-brand-gold/30 px-4 py-1.5 rounded-full">أداة ذكية مجانية</span>
+                <h2 class="text-3xl sm:text-4xl font-black mt-4 mb-3">حاسبة تقدير تكلفة الدهان في مكة</h2>
+                <p class="text-gray-400 text-sm sm:text-base">احصل على تقدير فوري لتكلفة مشروعك بالريال السعودي، وأرسل التفاصيل مباشرة إلى واتساب المعلم.</p>
+            </div>
+
+            <div class="bg-brand-charcoal border border-gray-700/80 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="grid md:grid-cols-12 gap-8 items-center">
+                    
+                    <!-- مدخلات الحاسبة -->
+                    <div class="md:col-span-7 space-y-6">
+                        
+                        <!-- 1. المساحة بالمتر المربع -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="calc-area" class="font-bold text-gray-200 text-sm sm:text-base">
+                                    <i class="fa-solid fa-ruler-combined text-brand-gold ml-1.5"></i> مساحة الجدران / الواجهة (متر مربع):
+                                </label>
+                                <span id="area-badge" class="bg-brand-dark text-brand-gold font-extrabold px-3 py-1 rounded-lg border border-brand-gold/30 text-sm">120 م²</span>
+                            </div>
+                            <input type="range" id="calc-area-range" min="20" max="1000" step="10" value="120" class="w-full accent-brand-gold cursor-pointer h-2 bg-brand-dark rounded-lg mb-3">
+                            <div class="relative">
+                                <input type="number" id="calc-area" min="10" max="10000" value="120" class="w-full bg-brand-dark border border-gray-700 focus:border-brand-gold rounded-xl px-4 py-3 text-white font-bold focus:outline-none" placeholder="أدخل المساحة بالمتر المربع">
+                                <span class="absolute left-4 top-3.5 text-gray-400 text-sm">متر²</span>
+                            </div>
+                        </div>
+
+                        <!-- 2. نوع الدهان أو الديكور -->
+                        <div>
+                            <label for="calc-type" class="block font-bold text-gray-200 text-sm sm:text-base mb-2">
+                                <i class="fa-solid fa-swatchbook text-brand-gold ml-1.5"></i> نوع الدهان / الخدمة المطلوبة:
+                            </label>
+                            <select id="calc-type" class="w-full bg-brand-dark border border-gray-700 focus:border-brand-gold rounded-xl px-4 py-3.5 text-white font-semibold focus:outline-none cursor-pointer">
+                                <option value="18" data-name="دهانات داخلية سادة (جوتن / الجزيرة)">دهانات داخلية سادة (جوتن / الجزيرة)</option>
+                                <option value="28" data-name="دهانات ديكورية (قطيفة / شمواه / روشن)">دهانات ديكورية (قطيفة / شمواه / روشن)</option>
+                                <option value="35" data-name="دهانات واجهات خارجية (بروفايل / رشة)">دهانات واجهات خارجية (بروفايل / رشة)</option>
+                                <option value="65" data-name="تركيب بديل الرخام أو بديل الخشب">تركيب بديل الرخام أو بديل الخشب</option>
+                                <option value="30" data-name="تركيب ورق جدران ثلاثي الأبعاد">تركيب ورق جدران ثلاثي الأبعاد</option>
+                                <option value="45" data-name="دهانات إيبوكسي للأرضيات">دهانات إيبوكسي للأرضيات</option>
+                            </select>
+                        </div>
+
+                        <!-- 3. مستوى التشطيب والشمولية -->
+                        <div>
+                            <label class="block font-bold text-gray-200 text-sm sm:text-base mb-2">
+                                <i class="fa-solid fa-layer-group text-brand-gold ml-1.5"></i> نطاق العمل والتشطيب:
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="calc-finish" value="0.65" data-label="شغل يد فقط (بدون مواد)" class="peer sr-only">
+                                    <div class="p-3 rounded-xl bg-brand-dark border border-gray-700 peer-checked:border-brand-gold peer-checked:bg-brand-gold/10 text-center transition-all">
+                                        <div class="font-bold text-sm text-white">شغل يد فقط</div>
+                                        <div class="text-xs text-gray-400 mt-0.5">بدون مواد</div>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="calc-finish" value="1" data-label="تجديد وجهين (شامل المواد)" class="peer sr-only" checked>
+                                    <div class="p-3 rounded-xl bg-brand-dark border border-gray-700 peer-checked:border-brand-gold peer-checked:bg-brand-gold/10 text-center transition-all">
+                                        <div class="font-bold text-sm text-white">تجديد وجهين</div>
+                                        <div class="text-xs text-gray-400 mt-0.5">شامل المواد</div>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="calc-finish" value="1.4" data-label="تأسيس كامل معجون + وجهين (شامل المواد)" class="peer sr-only">
+                                    <div class="p-3 rounded-xl bg-brand-dark border border-gray-700 peer-checked:border-brand-gold peer-checked:bg-brand-gold/10 text-center transition-all">
+                                        <div class="font-bold text-sm text-white">تأسيس كامل</div>
+                                        <div class="text-xs text-gray-400 mt-0.5">معجون + دهان</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- بطاقة النتيجة والإرسال -->
+                    <div class="md:col-span-5 bg-gradient-to-br from-brand-dark to-[#0d0f13] border border-brand-gold/40 rounded-2xl p-6 text-center flex flex-col justify-between h-full shadow-inner">
+                        <div>
+                            <span class="text-xs text-gray-400 uppercase tracking-wider">التكلفة التقديرية التقريبية</span>
+                            <div class="my-4">
+                                <span id="calc-result" class="text-4xl sm:text-5xl font-black text-gold-gradient">2,160</span>
+                                <span class="text-brand-gold font-bold text-lg mr-1">ريال</span>
+                            </div>
+                            <p class="text-xs text-gray-400 leading-relaxed mb-6">
+                                * هذا السعر تقديري أولي، ويتم تحديد السعر النهائي بدقة بعد المعاينة المجانية للموقع في مكة وتحديد حالة الجدران.
+                            </p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <button id="send-calc-whatsapp" type="button" class="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold py-4 px-5 rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>أرسل التقدير عبر واتساب</span>
+                            </button>
+                            <a href="tel:0553727512" class="w-full flex items-center justify-center gap-2 bg-brand-charcoal hover:bg-gray-800 text-gray-200 font-bold py-3 rounded-xl border border-gray-700 text-sm transition-colors">
+                                <i class="fa-solid fa-phone text-brand-gold"></i>
+                                <span>استفسر هاتفياً: 0553727512</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. معرض الأعمال في أحياء مكة (Portfolio Section) ==================== -->
+    <section id="portfolio" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-brand-goldDark font-bold text-sm bg-brand-gold/15 px-4 py-1.5 rounded-full">معرض أعمالنا</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-brand-dark mt-4 mb-3">مشاريع نفذناها في أحياء مكة المكرمة</h2>
+                <p class="text-gray-600 text-base">نماذج حقيقية من أعمالنا في العزيزية، الشوقية، بطحاء قريش، العوالي، والنوارية.</p>
+            </div>
+
+            <!-- أزرار التصفية (Filter Buttons) -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12">
+                <button data-filter="all" class="filter-btn active bg-brand-dark text-brand-gold font-bold px-5 py-2.5 rounded-xl text-sm shadow-md transition-all">
+                    جميع الأعمال
+                </button>
+                <button data-filter="interior" class="filter-btn bg-white text-gray-700 hover:bg-gray-100 font-bold px-5 py-2.5 rounded-xl text-sm border border-gray-200 transition-all">
+                    دهانات داخلية
+                </button>
+                <button data-filter="decor" class="filter-btn bg-white text-gray-700 hover:bg-gray-100 font-bold px-5 py-2.5 rounded-xl text-sm border border-gray-200 transition-all">
+                    ديكورات وجبس
+                </button>
+                <button data-filter="exterior" class="filter-btn bg-white text-gray-700 hover:bg-gray-100 font-bold px-5 py-2.5 rounded-xl text-sm border border-gray-200 transition-all">
+                    دهانات خارجية
+                </button>
+                <button data-filter="execution" class="filter-btn bg-white text-gray-700 hover:bg-gray-100 font-bold px-5 py-2.5 rounded-xl text-sm border border-gray-200 transition-all">
+                    مراحل التنفيذ الميداني
+                </button>
+            </div>
+
+            <!-- شبكة المشاريع -->
+            <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                
+                <!-- مشروع 1: العوالي - ديكورات وجبس وبديل خشب -->
+                <div class="portfolio-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 transition-all duration-300" data-category="decor">
+                    <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openProjectModal('صالة بتشطيب حديث - ديكورات جبس وبدائل خشبية', 'حي العوالي - مكة المكرمة', 'تصميم وتنفيذ صالة استقبال تجمع بين ديكورات الجبس المعلقة، الإضاءة المخفية الدافئة، وتكسيات بديل الخشب والرخام مع دهانات جوتن فينوماستيك.', 'https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1000&q=85')">
+                        <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/1C1E22/C59B5F?text=مشروع+حي+العوالي';" 
+                             alt="صالة بتشطيب حديث يجمع بين ديكورات الجبس والإضاءة المخفية والبدائل الخشبية" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-brand-gold text-brand-dark font-bold px-4 py-2 rounded-xl text-sm shadow-lg">
+                                <i class="fa-solid fa-eye ml-1"></i> معاينة التفاصيل
+                            </span>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-brand-dark/90 text-brand-gold text-xs font-bold px-3 py-1.5 rounded-xl backdrop-blur-sm">
+                            <i class="fa-solid fa-location-dot ml-1"></i> حي العوالي
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-brand-goldDark">ديكورات وجبس</span>
+                        <h3 class="text-lg font-bold text-brand-dark mt-1">ديكورات جبس وبدائل خشبية وإضاءة</h3>
+                        <p class="text-gray-500 text-xs mt-1.5 line-clamp-2">تنفيذ متكامل لصالة بتشطيب حديث يجمع بين الجبس والإضاءة المخفية وبديل الخشب.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 2: الشوقية - واجهة خارجية بروفايل -->
+                <div class="portfolio-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 transition-all duration-300" data-category="exterior">
+                    <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openProjectModal('دهان واجهة فيلا سكنية - بروفايل الجزيرة', 'حي الشوقية - مكة المكرمة', 'تأسيس وعزل واجهة فيلا سكنية بالكامل وتنفيذ بروفايل الجزيرة المقاوم للعوامل الجوية وحرارة الشمس في مكة بلون بيج رملي أنيق.', 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=85')">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/1C1E22/C59B5F?text=مشروع+حي+الشوقية';" 
+                             alt="واجهة فيلا حي الشوقية" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-brand-gold text-brand-dark font-bold px-4 py-2 rounded-xl text-sm shadow-lg">
+                                <i class="fa-solid fa-eye ml-1"></i> معاينة التفاصيل
+                            </span>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-brand-dark/90 text-brand-gold text-xs font-bold px-3 py-1.5 rounded-xl backdrop-blur-sm">
+                            <i class="fa-solid fa-location-dot ml-1"></i> حي الشوقية
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-brand-goldDark">دهانات خارجية</span>
+                        <h3 class="text-lg font-bold text-brand-dark mt-1">واجهة فيلا بروفايل خارجي</h3>
+                        <p class="text-gray-500 text-xs mt-1.5 line-clamp-2">دهان بروفايل خارجي عالي المقاومة لحرارة الشمس في حي الشوقية.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 3: بطحاء قريش - دهانات داخلية غرفة معيشة -->
+                <div class="portfolio-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 transition-all duration-300" data-category="interior">
+                    <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openProjectModal('غرفة معيشة بألوان دهانات هادئة ومتناسقة', 'حي بطحاء قريش - مكة المكرمة', 'تأسيس معجون 3 أوجه مع صنفرة آلية ودهان جوتن ليدي ديزاين بألوان هادئة ومتناسقة مع الإضاءة الديكورية والأثاث العصري.', 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85')">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/1C1E22/C59B5F?text=مشروع+بطحاء+قريش';" 
+                             alt="غرفة معيشة بألوان دهانات هادئة ومتناسقة مع إضاءة ديكورية وأثاث عصري" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-brand-gold text-brand-dark font-bold px-4 py-2 rounded-xl text-sm shadow-lg">
+                                <i class="fa-solid fa-eye ml-1"></i> معاينة التفاصيل
+                            </span>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-brand-dark/90 text-brand-gold text-xs font-bold px-3 py-1.5 rounded-xl backdrop-blur-sm">
+                            <i class="fa-solid fa-location-dot ml-1"></i> حي بطحاء قريش
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-brand-goldDark">دهانات داخلية</span>
+                        <h3 class="text-lg font-bold text-brand-dark mt-1">غرفة معيشة بألوان دهانات هادئة</h3>
+                        <p class="text-gray-500 text-xs mt-1.5 line-clamp-2">تأسيس وتنفيذ دهانات جوتن الداخلية بألوان متناسقة مع الإضاءة الديكورية.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 4: العزيزية - ممر داخلي بدهانات حيادية وأسقف جبسية -->
+                <div class="portfolio-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 transition-all duration-300" data-category="decor">
+                    <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openProjectModal('تشطيب مداخل وممرات داخلية بدهانات حيادية', 'حي العزيزية - مكة المكرمة', 'تنفيذ دهانات حيادية ناعمة وقابلة للغسيل للمداخل والممرات مع أسقف جبسية حديثة وإضاءة جدارية موزعة بعناية.', 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=85')">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/1C1E22/C59B5F?text=مشروع+حي+العزيزية';" 
+                             alt="ممر داخلي بدهانات حيادية ناعمة وأسقف جبسية بإضاءة جدارية" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-brand-gold text-brand-dark font-bold px-4 py-2 rounded-xl text-sm shadow-lg">
+                                <i class="fa-solid fa-eye ml-1"></i> معاينة التفاصيل
+                            </span>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-brand-dark/90 text-brand-gold text-xs font-bold px-3 py-1.5 rounded-xl backdrop-blur-sm">
+                            <i class="fa-solid fa-location-dot ml-1"></i> حي العزيزية
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-brand-goldDark">ديكورات وجبس</span>
+                        <h3 class="text-lg font-bold text-brand-dark mt-1">مدخل وممر بدهانات حيادية وجبس</h3>
+                        <p class="text-gray-500 text-xs mt-1.5 line-clamp-2">دهانات حيادية ناعمة وأسقف جبسية بإضاءة جدارية في حي العزيزية.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 5: النوارية - مراحل التنفيذ الميداني وحماية الأرضيات -->
+                <div class="portfolio-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 transition-all duration-300" data-category="execution">
+                    <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openProjectModal('تنفيذ دهانات الجدران بالرول مع حماية الأرضيات', 'حي النوارية - مكة المكرمة', 'لقطة من موقع العمل توضح دقة التأسيس وتنفيذ دهانات الجدران بالرول الاحترافي مع تغطية الأرضيات والأثاث بالكامل للحفاظ على نظافة المكان.', 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1000&q=85')">
+                        <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/1C1E22/C59B5F?text=تنفيذ+ميداني+النوارية';" 
+                             alt="فني دهانات يستخدم رول الدهان لتنفيذ طلاء الجدران على أرضية مغطاة" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-brand-gold text-brand-dark font-bold px-4 py-2 rounded-xl text-sm shadow-lg">
+                                <i class="fa-solid fa-eye ml-1"></i> معاينة التفاصيل
+                            </span>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-brand-dark/90 text-brand-gold text-xs font-bold px-3 py-1.5 rounded-xl backdrop-blur-sm">
+                            <i class="fa-solid fa-location-dot ml-1"></i> حي النوارية
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-brand-goldDark">مراحل التنفيذ الميداني</span>
+                        <h3 class="text-lg font-bold text-brand-dark mt-1">تنفيذ الطلاء بالرول وحماية الأرضيات</h3>
+                        <p class="text-gray-500 text-xs mt-1.5 line-clamp-2">تغطية كاملة للأرضيات وتنفيذ احترافي للدهان بالرول في حي النوارية.</p>
+                    </div>
+                </div>
+
+                <!-- مشروع 6: الشرائع - دهان أسوار وواجهات -->
+                <div class="portfolio-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 transition-all duration-300" data-category="exterior">
+                    <div class="relative h-64 overflow-hidden cursor-pointer" onclick="openProjectModal('دهان أسوار وواجهات عمارة سكنية', 'حي الشرائع - مكة المكرمة', 'معالجة التشققات الخارجية وتنفيذ دهان جرافيت خارجي مع عزل مائي وحراري للأسوار والواجهة في حي الشرائع.', 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=85')">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x600/1C1E22/C59B5F?text=مشروع+حي+الشرائع';" 
+                             alt="واجهة عمارة حي الشرائع" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="bg-brand-gold text-brand-dark font-bold px-4 py-2 rounded-xl text-sm shadow-lg">
+                                <i class="fa-solid fa-eye ml-1"></i> معاينة التفاصيل
+                            </span>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-brand-dark/90 text-brand-gold text-xs font-bold px-3 py-1.5 rounded-xl backdrop-blur-sm">
+                            <i class="fa-solid fa-location-dot ml-1"></i> حي الشرائع
+                        </span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-brand-goldDark">دهانات خارجية</span>
+                        <h3 class="text-lg font-bold text-brand-dark mt-1">دهان واجهة وأسوار عمارة</h3>
+                        <p class="text-gray-500 text-xs mt-1.5 line-clamp-2">تنفيذ دهان جرافيت خارجي متكامل مع ضمان ثبات اللون.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. لماذا تختارنا وخطوات التنفيذ الميداني وآراء العملاء ==================== -->
+    <section id="why-us" class="py-20 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- قسم إبراز جودة التنفيذ وحماية الموقع (مدعوم بصورة التنفيذ الميداني) -->
+            <div class="bg-brand-light rounded-3xl p-6 sm:p-10 lg:p-12 border border-gray-200/80 mb-20 shadow-sm">
+                <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    <div class="lg:col-span-6">
+                        <div class="relative rounded-2xl overflow-hidden shadow-xl border-4 border-white">
+                            <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1000&q=85" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/1000x700/1C1E22/C59B5F?text=تنفيذ+احترافي+وحماية+الأرضيات';" 
+                                 alt="فني دهانات يستخدم رول الدهان لتنفيذ طلاء الجدران على أرضية مغطاة" 
+                                 class="w-full h-72 sm:h-96 object-cover">
+                            <div class="absolute bottom-4 right-4 bg-brand-dark/95 text-brand-gold px-4 py-2 rounded-xl text-xs sm:text-sm font-bold backdrop-blur-sm border border-brand-gold/30">
+                                <i class="fa-solid fa-broom ml-1.5"></i> تغطية كاملة للأرضيات والأثاث قبل البدء
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 space-y-5">
+                        <span class="text-brand-goldDark font-bold text-sm bg-brand-gold/15 px-4 py-1.5 rounded-full">معايير التنفيذ الاحترافي</span>
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-dark leading-tight">
+                            نهتم بأدق التفاصيل ونحافظ على نظافة منزلك أثناء العمل
+                        </h2>
+                        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                            نحن نعلم أن تجديد الدهانات قد يسبب قلقاً بشأن نظافة الأرضيات والأثاث؛ لذلك نعتمد نظام عمل منظم يبدأ بتغليف وحماية المكان بالكامل قبل فتح أول عبوة دهان.
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-8 h-8 rounded-lg bg-brand-dark text-brand-gold font-extrabold text-sm flex items-center justify-center shrink-0 mt-0.5">1</div>
+                                <div>
+                                    <h4 class="font-bold text-brand-dark text-base">تغطية الأرضيات والأثاث والأبواب</h4>
+                                    <p class="text-gray-500 text-xs sm:text-sm mt-0.5">استخدام أغطية بلاستيكية وأشرطة لاصقة مخصصة لحماية البورسلين والرخام والأثاث.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-8 h-8 rounded-lg bg-brand-dark text-brand-gold font-extrabold text-sm flex items-center justify-center shrink-0 mt-0.5">2</div>
+                                <div>
+                                    <h4 class="font-bold text-brand-dark text-base">الصنفرة ومعالجة الشروخ والتأسيس</h4>
+                                    <p class="text-gray-500 text-xs sm:text-sm mt-0.5">إزالة أي تقشرات قديمة ومعالجة الرطوبة وتأسيس الجدران بالمعجون للحصول على سطح أملس تماماً.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-8 h-8 rounded-lg bg-brand-dark text-brand-gold font-extrabold text-sm flex items-center justify-center shrink-0 mt-0.5">3</div>
+                                <div>
+                                    <h4 class="font-bold text-brand-dark text-base">الطلاء الاحترافي وتسليم الموقع نظيفاً</h4>
+                                    <p class="text-gray-500 text-xs sm:text-sm mt-0.5">تطبيق وجهين أو ثلاثة من دهانات جوتن والجزيرة الأصلية بالرول والرش الحديث مع تنظيف شامل بعد الانتهاء.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-3 flex flex-wrap gap-3">
+                            <a href="tel:0553727512" class="inline-flex items-center gap-2 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-bold px-6 py-3.5 rounded-xl transition-colors text-sm">
+                                <i class="fa-solid fa-phone"></i> استشر المعلم الآن: <span dir="ltr">0553727512</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- مميزات العمل -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-brand-goldDark font-bold text-sm bg-brand-gold/15 px-4 py-1.5 rounded-full">الجودة والثقة</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-brand-dark mt-4 mb-3">لماذا يختارنا عملاؤنا في مكة المكرمة؟</h2>
+                <p class="text-gray-600 text-base">نلتزم بأعلى معايير الجودة والاحترافية منذ لحظة المعاينة وحتى تسليم المفتاح.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
+                <div class="bg-brand-light p-6 rounded-3xl border border-gray-200/70 text-center hover:border-brand-gold transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-brand-dark text-brand-gold flex items-center justify-center text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-brand-dark mb-2">ضمان على جودة العمل</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">نقدم ضماناً حقيقياً على ثبات الألوان وجودة التأسيس ضد التقشر والرطوبة.</p>
+                </div>
+
+                <div class="bg-brand-light p-6 rounded-3xl border border-gray-200/70 text-center hover:border-brand-gold transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-brand-dark text-brand-gold flex items-center justify-center text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-brand-dark mb-2">خامات جوتن والجزيرة</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">نستخدم الدهانات الأصلية المعتمدة من كبرى الشركات (جوتن، الجزيرة، عسيب).</p>
+                </div>
+
+                <div class="bg-brand-light p-6 rounded-3xl border border-gray-200/70 text-center hover:border-brand-gold transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-brand-dark text-brand-gold flex items-center justify-center text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-brand-dark mb-2">الالتزام بالمواعيد</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">فريق عمل متكامل ومنظم لإنجاز المشاريع في الوقت المحدد بدقة ونظافة تامة.</p>
+                </div>
+
+                <div class="bg-brand-light p-6 rounded-3xl border border-gray-200/70 text-center hover:border-brand-gold transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-brand-dark text-brand-gold flex items-center justify-center text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-brand-dark mb-2">معاينة مجانية بمكة</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">نصلك أينما كنت في جميع أحياء مكة المكرمة لرفع المقاسات وتقديم الاستشارة مجاناً.</p>
+                </div>
+            </div>
+
+            <!-- قسم آراء العملاء (Testimonials) -->
+            <div id="reviews" class="bg-brand-dark rounded-3xl p-8 sm:p-12 text-white">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                    <div>
+                        <span class="text-brand-gold font-bold text-sm">تجارب حقيقية</span>
+                        <h3 class="text-2xl sm:text-3xl font-black mt-1">ماذا يقول عملاؤنا في مكة عن خدماتنا؟</h3>
+                    </div>
+                    <div class="flex items-center gap-2 bg-brand-charcoal px-4 py-2 rounded-xl border border-gray-700 self-start md:self-auto">
+                        <div class="text-brand-gold text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs font-bold text-gray-300">تقييم 4.9 / 5 من عملائنا</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- تقييم 1 -->
+                    <div class="bg-brand-charcoal p-6 rounded-2xl border border-gray-800 flex flex-col justify-between">
+                        <div>
+                            <div class="text-brand-gold text-xs mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                                "ما شاء الله تبارك الله، شغل قمة في النظافة والدقة. نفذوا لي دهان الشقة بالكامل مع بديل الرخام في المجلس بحي بطحاء قريش وسلموني الشغل قبل الموعد."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-gray-800">
+                            <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold font-bold flex items-center justify-center">أ</div>
+                            <div>
+                                <div class="font-bold text-sm text-white">أبو عبدالرحمن الحربي</div>
+                                <div class="text-xs text-gray-400">حي بطحاء قريش - مكة</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- تقييم 2 -->
+                    <div class="bg-brand-charcoal p-6 rounded-2xl border border-gray-800 flex flex-col justify-between">
+                        <div>
+                            <div class="text-brand-gold text-xs mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                                "تعاملت معهم لدهان واجهة الفيلا بروفايل خارجي في حي العوالي. أمانة في استخدام خامات الجزيرة الأصلية وأسعارهم جداً منافسة مقارنة بالسوق."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-gray-800">
+                            <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold font-bold flex items-center justify-center">م</div>
+                            <div>
+                                <div class="font-bold text-sm text-white">م. طارق المالكي</div>
+                                <div class="text-xs text-gray-400">حي العوالي - مكة</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- تقييم 3 -->
+                    <div class="bg-brand-charcoal p-6 rounded-2xl border border-gray-800 flex flex-col justify-between">
+                        <div>
+                            <div class="text-brand-gold text-xs mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                                "كان عندي مشكلة رطوبة وتقشر في جدران الصالة، عالجوها بشكل جذري وأعادوا الدهان بلون جوتن راقي جداً، والأثاث تم تغطيته بالكامل لحمايته."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-gray-800">
+                            <div class="w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold font-bold flex items-center justify-center">س</div>
+                            <div>
+                                <div class="font-bold text-sm text-white">سعود القثامي</div>
+                                <div class="text-xs text-gray-400">حي الشوقية - مكة</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== 7. نموذج طلب معاينة مجانية (Contact Form) ==================== -->
+    <section id="contact" class="py-20 bg-brand-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-gray-200/80 overflow-hidden grid lg:grid-cols-12">
+                
+                <!-- معلومات التواصل المباشر -->
+                <div class="lg:col-span-5 bg-brand-dark text-white p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -bottom-16 -left-16 w-64 h-64 bg-brand-gold/10 rounded-full blur-2xl pointer-events-none"></div>
+                    
+                    <div>
+                        <span class="inline-block bg-brand-gold/20 text-brand-gold text-xs font-bold px-3 py-1 rounded-full mb-4">تواصل معنا الآن</span>
+                        <h2 class="text-2xl sm:text-3xl font-black leading-snug mb-4">احجز موعد معاينة مجانية في مكة المكرمة</h2>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-8">
+                            اترك بياناتك في النموذج أو اتصل بنا مباشرة، وسيتواصل معك المعلم لتحديد موعد زيارة الموقع وتقديم أفضل عرض سعر.
+                        </p>
+
+                        <div class="space-y-5">
+                            <a href="tel:0553727512" class="flex items-center gap-4 group">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-charcoal border border-gray-700 group-hover:border-brand-gold flex items-center justify-center text-brand-gold text-xl transition-colors">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-400">اتصال هاتفي مباشر</div>
+                                    <div class="text-lg font-extrabold text-white group-hover:text-brand-gold transition-colors" dir="ltr">055 372 7512</div>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/966553727512" target="_blank" class="flex items-center gap-4 group">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-charcoal border border-gray-700 group-hover:border-[#25D366] flex items-center justify-center text-[#25D366] text-2xl transition-colors">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-400">واتساب سريع (24/7)</div>
+                                    <div class="text-lg font-extrabold text-white group-hover:text-[#25D366] transition-colors" dir="ltr">055 372 7512</div>
+                                </div>
+                            </a>
+
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-brand-charcoal border border-gray-700 flex items-center justify-center text-brand-gold text-xl">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs text-gray-400">نطاق الخدمة</div>
+                                    <div class="text-sm font-bold text-white">جميع أحياء مكة المكرمة وضواحيها</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-8 mt-8 border-t border-gray-800 text-xs text-gray-400">
+                        الأحياء المخدومة: العوالي، الشوقية، بطحاء قريش، العزيزية، النوارية، الشرائع، الزايدي، الرصيفة، وغيرها.
+                    </div>
+                </div>
+
+                <!-- نموذج الإرسال عبر واتساب -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-brand-dark mb-2">نموذج طلب معاينة وعرض سعر</h3>
+                    <p class="text-gray-500 text-sm mb-6">سيتم تنسيق بياناتك وإرسالها فوراً إلى واتساب المعلم (0553727512).</p>
+
+                    <form id="inspection-form" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="client-name" class="block text-sm font-bold text-gray-700 mb-1.5">الاسم الكريم *</label>
+                                <input type="text" id="client-name" required placeholder="مثال: محمد العتيبي" class="w-full px-4 py-3 rounded-xl bg-brand-light border border-gray-300 focus:border-brand-gold focus:bg-white focus:outline-none text-sm font-semibold">
+                            </div>
+
+                            <div>
+                                <label for="client-district" class="block text-sm font-bold text-gray-700 mb-1.5">الحي في مكة المكرمة *</label>
+                                <select id="client-district" required class="w-full px-4 py-3 rounded-xl bg-brand-light border border-gray-300 focus:border-brand-gold focus:bg-white focus:outline-none text-sm font-semibold">
+                                    <option value="">اختر الحي...</option>
+                                    <option value="حي العوالي">حي العوالي</option>
+                                    <option value="حي الشوقية">حي الشوقية</option>
+                                    <option value="حي بطحاء قريش">حي بطحاء قريش</option>
+                                    <option value="حي العزيزية">حي العزيزية</option>
+                                    <option value="حي النوارية">حي النوارية</option>
+                                    <option value="حي الشرائع">حي الشرائع</option>
+                                    <option value="حي الزايدي">حي الزايدي</option>
+                                    <option value="حي الرصيفة">حي الرصيفة</option>
+                                    <option value="حي الكعكية">حي الكعكية</option>
+                                    <option value="حي آخر في مكة">حي آخر في مكة المكرمة</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="client-service" class="block text-sm font-bold text-gray-700 mb-1.5">نوع الخدمة المطلوبة *</label>
+                            <select id="client-service" required class="w-full px-4 py-3 rounded-xl bg-brand-light border border-gray-300 focus:border-brand-gold focus:bg-white focus:outline-none text-sm font-semibold">
+                                <option value="دهانات داخلية مودرن">دهانات داخلية مودرن (جوتن / الجزيرة)</option>
+                                <option value="دهانات واجهات خارجية وبروفايل">دهانات واجهات خارجية وبروفايل</option>
+                                <option value="ديكورات بديل الخشب والرخام">ديكورات بديل الخشب والرخام</option>
+                                <option value="ورق جدران ثلاثي الأبعاد">ورق جدران ثلاثي الأبعاد</option>
+                                <option value="ترميم ومعالجة الرطوبة والتشققات">ترميم ومعالجة الرطوبة والتشققات</option>
+                                <option value="دهانات إيبوكسي للأرضيات">دهانات إيبوكسي للأرضيات</option>
+                                <option value="تشطيب متكامل (دهانات + ديكورات)">تشطيب متكامل (دهانات + ديكورات)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="client-notes" class="block text-sm font-bold text-gray-700 mb-1.5">تفاصيل إضافية (اختياري)</label>
+                            <textarea id="client-notes" rows="3" placeholder="مثال: مساحة الشقة تقريباً، أو الوقت المناسب للمعاينة..." class="w-full px-4 py-3 rounded-xl bg-brand-light border border-gray-300 focus:border-brand-gold focus:bg-white focus:outline-none text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full flex items-center justify-center gap-3 bg-brand-dark hover:bg-brand-gold text-white hover:text-brand-dark font-extrabold py-4 px-6 rounded-2xl shadow-lg transition-all text-base">
+                            <i class="fa-brands fa-whatsapp text-2xl text-[#25D366]"></i>
+                            <span>إرسال طلب المعاينة عبر واتساب</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. التذييل (Footer) ==================== -->
+    <footer class="bg-brand-dark text-gray-400 border-t border-gray-800 pt-14 pb-24 sm:pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-gray-800">
+                
+                <!-- نبذة -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-brand-gold text-brand-dark flex items-center justify-center">
+                            <i class="fa-solid fa-paint-roller text-lg"></i>
+                        </div>
+                        <span class="text-white font-extrabold text-xl">معلم دهانات <span class="text-brand-gold">مكة</span></span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-gray-400">
+                        متخصصون في تنفيذ كافة أعمال الدهانات الداخلية والخارجية والديكورات العصرية في مكة المكرمة بأعلى معايير الجودة والالتزام وبأفضل الأسعار.
+                    </p>
+                </div>
+
+                <!-- روابط سريعة -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-brand-gold transition-colors">الرئيسية</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition-colors">خدمات الدهانات والديكور</a></li>
+                        <li><a href="#calculator" class="hover:text-brand-gold transition-colors">حاسبة تكلفة الدهان</a></li>
+                        <li><a href="#portfolio" class="hover:text-brand-gold transition-colors">معرض الأعمال في مكة</a></li>
+                        <li><a href="#contact" class="hover:text-brand-gold transition-colors">طلب معاينة مجانية</a></li>
+                    </ul>
+                </div>
+
+                <!-- التواصل السريع -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4">تواصل معنا مباشرة</h4>
+                    <p class="text-sm mb-4">متواجدون للرد على استفساراتكم وحجز مواعيد المعاينة المجانية طوال أيام الأسبوع:</p>
+                    <div class="flex flex-col gap-3">
+                        <a href="tel:0553727512" class="inline-flex items-center gap-2 text-brand-gold font-extrabold text-lg hover:underline">
+                            <i class="fa-solid fa-phone"></i>
+                            <span dir="ltr">055 372 7512</span>
+                        </a>
+                        <a href="https://wa.me/966553727512" target="_blank" class="inline-flex items-center gap-2 text-[#25D366] font-bold text-sm hover:underline">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>مراسلة فورية عبر واتساب</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-6 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-2">
+                <p>© <span id="current-year"></span> معلم دهانات وديكورات مكة المكرمة. جميع الحقوق محفوظة.</p>
+                <p>رقم التواصل المباشر: <a href="tel:0553727512" class="text-brand-gold font-bold" dir="ltr">0553727512</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 9. الأزرار العائمة أسفل الشاشة (Floating Action Buttons) ==================== -->
+    <div class="fixed bottom-5 left-5 z-50 flex flex-col gap-3">
+        <!-- زر الاتصال العائم -->
+        <a href="tel:0553727512" aria-label="اتصال مباشر" title="اتصال مباشر: 0553727512" class="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-brand-gold hover:bg-brand-goldLight text-brand-dark shadow-2xl flex items-center justify-center text-xl transition-transform hover:scale-110 border-2 border-brand-dark">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+
+        <!-- زر الواتساب العائم -->
+        <a href="https://wa.me/966553727512?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D9%81%D9%8A%20%D9%85%D9%83%D8%A9" target="_blank" aria-label="تواصل واتساب" title="تواصل واتساب: 0553727512" class="whatsapp-pulse w-14 h-14 sm:w-15 sm:h-15 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-2xl flex items-center justify-center text-3xl transition-transform hover:scale-110">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- ==================== 10. نافذة معاينة تفاصيل المشروع (Modal) ==================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl animate-fade-in">
+            <div class="relative h-64 sm:h-80">
+                <img id="modal-img" src="" alt="صورة المشروع" class="w-full h-full object-cover">
+                <button onclick="closeProjectModal()" aria-label="إغلاق" class="absolute top-4 left-4 w-10 h-10 rounded-full bg-brand-dark/80 text-white hover:bg-brand-gold hover:text-brand-dark flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+                <span id="modal-location" class="absolute bottom-4 right-4 bg-brand-gold text-brand-dark font-extrabold text-xs px-3 py-1.5 rounded-xl shadow"></span>
+            </div>
+            <div class="p-6 sm:p-8">
+                <h3 id="modal-title" class="text-xl sm:text-2xl font-black text-brand-dark mb-3"></h3>
+                <p id="modal-desc" class="text-gray-600 text-sm sm:text-base leading-relaxed mb-6"></p>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <a id="modal-whatsapp-btn" href="#" target="_blank" class="flex-1 flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-3.5 rounded-xl transition-colors text-sm">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> اطلب عمل مشابه عبر واتساب
+                    </a>
+                    <button onclick="closeProjectModal()" class="px-6 py-3.5 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold text-sm transition-colors">
+                        إغلاق
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== الأكواد البرمجية التفاعلية (JavaScript) ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. تحديث السنة الحالية في الفوتر
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 2. التحكم في قائمة الجوال (Mobile Menu)
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 3. منطق حاسبة تكلفة الدهان التفاعلية
+            const areaRange = document.getElementById('calc-area-range');
+            const areaInput = document.getElementById('calc-area');
+            const areaBadge = document.getElementById('area-badge');
+            const typeSelect = document.getElementById('calc-type');
+            const finishRadios = document.querySelectorAll('input[name="calc-finish"]');
+            const resultDisplay = document.getElementById('calc-result');
+            const sendCalcWhatsappBtn = document.getElementById('send-calc-whatsapp');
+
+            function calculateCost() {
+                let area = parseFloat(areaInput.value) || 0;
+                if (area < 0) area = 0;
+                
+                areaBadge.textContent = `${area} م²`;
+                
+                const baseRate = parseFloat(typeSelect.value);
+                let finishMultiplier = 1;
+                finishRadios.forEach(radio => {
+                    if (radio.checked) {
+                        finishMultiplier = parseFloat(radio.value);
+                    }
+                });
+
+                const total = Math.round(area * baseRate * finishMultiplier);
+                resultDisplay.textContent = total.toLocaleString('en-US');
+            }
+
+            // مزامنة شريط التمرير مع حقل الإدخال الرقمي
+            areaRange.addEventListener('input', (e) => {
+                areaInput.value = e.target.value;
+                calculateCost();
+            });
+
+            areaInput.addEventListener('input', (e) => {
+                const val = Math.min(Math.max(parseInt(e.target.value) || 20, 20), 1000);
+                areaRange.value = val;
+                calculateCost();
+            });
+
+            typeSelect.addEventListener('change', calculateCost);
+            finishRadios.forEach(radio => radio.addEventListener('change', calculateCost));
+
+            // حساب مبدئي عند التحميل
+            calculateCost();
+
+            // إرسال نتيجة الحاسبة عبر واتساب
+            sendCalcWhatsappBtn.addEventListener('click', () => {
+                const area = areaInput.value || 120;
+                const selectedOption = typeSelect.options[typeSelect.selectedIndex];
+                const serviceName = selectedOption.getAttribute('data-name');
+                let finishLabel = '';
+                finishRadios.forEach(radio => {
+                    if (radio.checked) finishLabel = radio.getAttribute('data-label');
+                });
+                const estimatedPrice = resultDisplay.textContent;
+
+                const message = `السلام عليكم، استخدمت حاسبة التكلفة في موقعكم بمكة:\n` +
+                                `- الخدمة: ${serviceName}\n` +
+                                `- المساحة التقريبية: ${area} متر مربع\n` +
+                                `- نطاق العمل: ${finishLabel}\n` +
+                                `- التكلفة التقديرية بالموقع: ${estimatedPrice} ريال\n\n` +
+                                `أرغب في الاستفسار وتحديد موعد للمعاينة.`;
+
+                const whatsappUrl = `https://wa.me/966553727512?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            });
+
+            // 4. تصفية معرض الأعمال (Portfolio Filter)
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // تحديث تنسيق الأزرار
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-brand-dark', 'text-brand-gold', 'shadow-md');
+                        b.classList.add('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+                    });
+                    btn.classList.remove('bg-white', 'text-gray-700', 'border', 'border-gray-200');
+                    btn.classList.add('bg-brand-dark', 'text-brand-gold', 'shadow-md');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    portfolioItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // 5. إرسال نموذج طلب المعاينة المجانية عبر واتساب
+            const inspectionForm = document.getElementById('inspection-form');
+            inspectionForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                const name = document.getElementById('client-name').value.trim();
+                const district = document.getElementById('client-district').value;
+                const service = document.getElementById('client-service').value;
+                const notes = document.getElementById('client-notes').value.trim();
+
+                let message = `السلام عليكم ورحمة الله،\n` +
+                              `أرغب في طلب *معاينة مجانية* في مكة المكرمة:\n` +
+                              `👤 الاسم: ${name}\n` +
+                              `📍 الحي: ${district}\n` +
+                              `🎨 الخدمة: ${service}\n`;
+                
+                if (notes) {
+                    message += `📝 ملاحظات: ${notes}\n`;
+                }
+
+                const whatsappUrl = `https://wa.me/966553727512?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            });
+        });
+
+        // 6. دوال فتح وإغلاق نافذة معاينة المشاريع
+        function openProjectModal(title, location, desc, imgSrc) {
+            const modal = document.getElementById('project-modal');
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-location').innerHTML = `<i class="fa-solid fa-location-dot ml-1"></i> ${location}`;
+            document.getElementById('modal-desc').textContent = desc;
+            document.getElementById('modal-img').src = imgSrc;
+            
+            const waText = `السلام عليكم، أعجبني مشروع (${title} - ${location}) في معرض أعمالكم، وأرغب في الاستفسار عن تنفيذ عمل مشابه.`;
+            document.getElementById('modal-whatsapp-btn').href = `https://wa.me/966553727512?text=${encodeURIComponent(waText)}`;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeProjectModal() {
+            const modal = document.getElementById('project-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // إغلاق النافذة عند النقر خارج المحتوى
+        document.getElementById('project-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeProjectModal();
+            }
+        });
+    </script>
+</body>
+</html>
